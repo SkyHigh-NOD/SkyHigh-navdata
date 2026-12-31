@@ -1,0 +1,70 @@
+{
+  "id": "area",
+  "name": "Area Control",
+  "description": "Dark area-control scope: square tracks with hatched line trails, hollow diamonds for uncorrelated traffic, X-shaped navaids, flat grey airspace and extended centrelines.",
+  "recommended_for": [
+    "CTR"
+  ],
+  "scan_segments": 6,
+  "trail_count": 6,
+  "sweep_seconds": 6,
+  "flags": {
+    "tick_trails": true,
+    "square_tracks": true,
+    "unrelated_diamond": true,
+    "x_navaids": true,
+    "extended_centrelines": true
+  },
+  "colours": {
+    "radar_background": "#1c1c1c",
+    "radar_circle": "#2e2e2e",
+    "radar_range_limit": "#3c3c3c",
+    "nav_fix": "#5c5c5c",
+    "nav_aid": "#5c5c5c",
+    "nav_airfield": "#5c5c5c",
+    "nav_RNAV": "#5c5c5c",
+    "selection_indicator": "#ffffff",
+    "ACFT_linked": "#edd825",
+    "ACFT_unlinked": "#edd825",
+    "ACFT_not_assumed": "#edd825",
+    "ACFT_flagged": "#ff0000",
+    "XPDR_call": "#ff0000",
+    "XPDR_identification": "#ffffff",
+    "assignment_OK": "#edd825",
+    "assignment_bad": "#ff0000",
+    "ACFT_trail": "#edd825",
+    "route_followed": "#5c5c5c",
+    "route_overridden": "#2e2e2e",
+    "separation_ring_OK": "#2e2e2e",
+    "separation_ring_warning": "#ffa500",
+    "separation_ring_bad": "#ff0000",
+    "radar_tag_line": "#5c5c5c",
+    "radar_tag_text": "#2d8b4e",
+    "radar_tag_fill": "#1c1c1c",
+    "strip_linked_OK": "#ffffff",
+    "strip_linked_warning": "#ffa500",
+    "strip_linked_alert": "#ff0000",
+    "strip_unlinked_identified": "#ffffff"
+  },
+  "strip_colours": {
+    "strip_selected": "#ffffff",
+    "strip_line": "#5c5c5c",
+    "value_box_border": "#5c5c5c"
+  },
+  "fonts": {
+    "radar_tag_font_family": "JetBrains Mono",
+    "radar_tag_font_size": 9,
+    "strip_card_font_family": "JetBrains Mono",
+    "strip_card_font_size": 8
+  },
+  "airspace_overrides": {
+    "default": "#5c5c5c",
+    "danger_keywords": [
+      "danger",
+      "dngr",
+      "prohibited",
+      "restricted"
+    ],
+    "danger_colour": "#803740"
+  }
+}
