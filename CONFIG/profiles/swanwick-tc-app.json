@@ -1,0 +1,63 @@
+{
+  "id": "swanwick-tc-app",
+  "name": "Swanwick \u2014 TC / APP",
+  "description": "Swanwick radar colors, terminal-control label sizing and compact strip text.",
+  "recommended_for": [
+    "AD"
+  ],
+  "scan_segments": 1,
+  "trail_count": 5,
+  "sweep_seconds": 6,
+  "flags": {
+    "airborne_glyph_swanwick": true,
+    "blob_ground_symbols": true,
+    "blob_trails": true,
+    "hide_ground_off_scope": true,
+    "ground_scope_surface": "eu",
+    "unified_airborne_colour": true,
+    "ground_state_from_surface": true,
+    "transparent_scratchpad": true
+  },
+  "colours": {
+    "radar_background": "#000000",
+    "radar_circle": "#007a7a",
+    "radar_range_limit": "#007a7a",
+    "nav_fix": "#007a7a",
+    "nav_aid": "#007a7a",
+    "nav_airfield": "#007a7a",
+    "nav_RNAV": "#007a7a",
+    "selection_indicator": "#68dd45",
+    "ACFT_linked": "#68dd45",
+    "ACFT_unlinked": "#68dd45",
+    "ACFT_not_assumed": "#68dd45",
+    "ACFT_flagged": "#fe6332",
+    "XPDR_call": "#fe6332",
+    "XPDR_identification": "#68dd45",
+    "assignment_OK": "#68dd45",
+    "assignment_bad": "#ff0000",
+    "ACFT_trail": "#bc8400",
+    "route_followed": "#bc8400",
+    "route_overridden": "#e8a300",
+    "separation_ring_OK": "#68dd45",
+    "separation_ring_warning": "#fefefe",
+    "separation_ring_bad": "#fe6332",
+    "radar_tag_line": "#68dd45",
+    "radar_tag_text": "#68dd45",
+    "radar_tag_fill": "#000000",
+    "strip_linked_OK": "#66ff00",
+    "strip_linked_warning": "#ffff00",
+    "strip_linked_alert": "#fe6332",
+    "strip_unlinked_identified": "#68dd45"
+  },
+  "strip_colours": {
+    "strip_selected": "#68dd45",
+    "strip_line": "#007a7a",
+    "value_box_border": "#007a7a"
+  },
+  "fonts": {
+    "radar_tag_font_family": "JetBrains Mono",
+    "radar_tag_font_size": 12,
+    "strip_card_font_family": "JetBrains Mono",
+    "strip_card_font_size": 12
+  }
+}

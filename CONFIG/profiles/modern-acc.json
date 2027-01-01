@@ -1,0 +1,57 @@
+{
+	"id": "modern-acc",
+	"name": "Modern ACC \u2014 Area Control",
+	"description": "Modern ACC radar colors, smaller area-control labels and compact strip text.",
+	"recommended_for": [],
+	"scan_segments": 6,
+	"trail_count": 6,
+	"sweep_seconds": 6,
+	"flags": {
+		"trim_history_to_trail_count": true,
+		"unassumed_xpdr_colour": true,
+		"transparent_scratchpad": true,
+		"blob_trails": true
+	},
+	"colours": {
+		"radar_background": "#000000",
+		"radar_circle": "#3c3c3c",
+		"radar_range_limit": "#a0a0a0",
+		"nav_fix": "#a0a0a0",
+		"nav_aid": "#a0a0a0",
+		"nav_airfield": "#a0a0a0",
+		"nav_RNAV": "#787878",
+		"selection_indicator": "#ffffff",
+		"ACFT_linked": "#fafa00",
+		"ACFT_unlinked": "#787878",
+		"ACFT_flagged": "#ff0808",
+		"ACFT_not_assumed": "#fa8000",
+		"XPDR_call": "#ff0808",
+		"XPDR_identification": "#ffffff",
+		"assignment_OK": "#809cc0",
+		"assignment_bad": "#ff0000",
+		"ACFT_trail": "#a0a0a0",
+		"route_followed": "#a0a0a0",
+		"route_overridden": "#3c96dc",
+		"separation_ring_OK": "#00a000",
+		"separation_ring_warning": "#ffaf60",
+		"separation_ring_bad": "#ff0808",
+		"radar_tag_line": "#6e6e6e",
+		"radar_tag_text": "#fafa00",
+		"radar_tag_fill": "#000000",
+		"strip_linked_OK": "#3ca03c",
+		"strip_linked_warning": "#3c3cdc",
+		"strip_linked_alert": "#ff0808",
+		"strip_unlinked_identified": "#fa8000"
+	},
+	"strip_colours": {
+		"strip_selected": "#ffffff",
+		"strip_line": "#a0a0a0",
+		"value_box_border": "#a0a0a0"
+	},
+	"fonts": {
+		"radar_tag_font_family": "JetBrains Mono",
+		"radar_tag_font_size": 7,
+		"strip_card_font_family": "JetBrains Mono",
+		"strip_card_font_size": 6
+	}
+}
