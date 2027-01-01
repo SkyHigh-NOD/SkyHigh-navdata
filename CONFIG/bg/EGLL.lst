@@ -1,2 +1,5 @@
-EGLL/EGLLW-RMA.draw  DRAW  Heathrow Westerly RMA
-EGLL/EGLLE-RMA.draw  DRAW  Heathrow Easterly RMA
+EGLL/EGLL-CTR.draw  DRAW  London CTR
+EGLL/EGLL-CTR-TMZ.draw  DRAW  London CTR TMZ
+EGLL/EGLL-ATZ.draw  DRAW  Heathrow ATZ
+EGLL/EGLL-RMA-Heathrow-West-RMA.draw  DRAW  Heathrow West RMA
+EGLL/EGLL-TMA-Heathrow-East-RMA.draw  DRAW  Heathrow East RMA
